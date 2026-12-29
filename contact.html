@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | Radhe Krishna car detailing</title>
+  <meta name="description" content="Contact Radhe Krishna car detailing for premium auto detailing services. Book exterior detailing, ceramic coating, paint correction, and more. Get a showroom shine today.">
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Contact & Booking | Radhe Krishna car detailing">
+  <meta property="og:description" content="Contact Radhe Krishna car detailing for premium auto detailing services. Book exterior detailing, ceramic coating, paint correction, and more.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://radhekrishna-detailing.com/contact.html">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1618844575612-ee6f01f04c6e?w=1200&h=630&fit=crop">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CDN with design tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        colors: {
+          primary: '#1F2937',
+          secondary: '#F59E0B',
+          accent: '#EF4444',
+          surface: '#FAFAFA',
+          ink: '#111827'
+        },
+        fontFamily: {
+          heading: ['Outfit', 'sans-serif'],
+          sans: ['Plus Jakarta Sans', 'sans-serif']
+        }
+      }
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ============================= STICKY HEADER ============================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200/60">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Compact Inline SVG Icon -->
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="text-primary">
+          <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+          <path d="M2 17l10 5 10-5"/>
+          <path d="M2 12l10 5 10-5"/>
+        </svg>
+        <span class="text-xl font-bold text-primary">Radhe Krishna car detailing</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-slate-600 hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="text-slate-600 hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="text-slate-600 hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="text-primary font-medium">Contact</a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:095861 30367" class="relative inline-flex items-center px-4 py-2 border border-primary text-primary rounded-full text-sm font-medium hover:bg-primary/10 transition-all">
+          <span class="relative">Call Now</span>
+        </a>
+        <a href="contact.html" class="relative inline-flex items-center px-4 py-2 bg-secondary text-white rounded-full text-sm font-medium hover:bg-amber-600 transition-all">
+          <span class="relative">Book Visit</span>
+        </a>
+      </div>
+    </div>
+</header>
+
+  <!-- ============================= MOBILE HAMBurger & DRAWER ============================= -->
+  <div class="mobile-menu-overlay fixed inset-0 bg-black/40 backdrop-blur-sm opacity-0 visibility-hidden transition-all duration-300 z-40" id="mobileMenuOverlay"></div>
+  <div class="mobile-drawer fixed right-0 top-0 bottom-0 w-80 bg-white shadow-lg shadow-slate-900/5 transform transition-transform duration-300 ease-out" id="mobileDrawer" style="transform: translateX(100%);">
+    <div class="p-6 flex flex-col gap-4">
+      <a href="index.html" class="text-primary font-semibold text-lg hover:underline">Home</a>
+      <a href="about.html" class="text-slate-700 hover:underline">About</a>
+      <a href="services.html" class="text-slate-700 hover:underline">Services</a>
+      <a href="reviews.html" class="text-slate-700 hover:underline">Reviews</a>
+      <a href="contact.html" class="text-primary font-medium">Contact</a>
+      <div class="pt-4 border-t border-slate-200">
+        <a href="tel:095861 30367" class="text-primary font-medium block">Call Now: 095861 30367</a>
+        <a href="https://wa.me/919586130367" class="text-secondary font-medium block mt-1">WhatsApp: 919586130367</a>
+      </div>
+    </div>
+  </div>
+  <button class="mobile-menu-btn fixed right-4 top-4 z-50 p-2" aria-label="Open mobile menu" id="mobileMenuBtn">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <line x1="3" y1="6" x2="21" y2="6"/>
+      <line x1="3" y1="12" x2="21" y2="12"/>
+      <line x1="3" y1="18" x2="21" y2="18"/>
+    </svg>
+  </button>
+
+  <!-- ============================= MAIN CONTENT ============================= -->
+  <main class="pt-20 pb-32">
+
+    <!-- ============ SECTION: Quick Action Cards ============ -->
+    <section class="max-w-7xl mx-auto px-6 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-4 max-w-5xl">
+        <!-- Click-to-Call Card -->
+        <div class="group border rounded-2xl p-5 bg-white shadow-lg shadow-slate-900/5 hover:shadow-xl transition-shadow">
+          <div class="w-10 h-10 flex items-center justify-center rounded-lg bg-primary/10 text-primary mb-3 group-hover:text-primary transition-colors">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.34A8.06 8.06 0 0 0 16 22H8v-2h8a2 2 0 0 0 2-2 2 2 0 0 0-2-2H8.91a8.35 8.35 0 0 0-2.33 1.19A11.92 11.92 0 0 1 3 16.92zM7 10l5 5 5-5M7 14l5 5 5-5"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold text-primary">Call Now</h3>
+          <p class="text-slate-600 text-sm mt-1">095861 30367</p>
+          <a href="tel:095861 30367" class="mt-2 inline-flex items-center text-xs font-medium text-secondary hover:underline">WhatsApp us</a>
+        </div>
+
+        <!-- WhatsApp Card -->
+        <div class="group border rounded-2xl p-5 bg-white shadow-lg shadow-slate-900/5 hover:shadow-xl transition-shadow">
+          <div class="w-10 h-10 flex items-center justify-center rounded-lg bg-secondary/10 text-secondary mb-3 group-hover:text-secondary transition-colors">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M2.01 5.99a2 2 0 0 1 1.41 2.47l8.59 8.06L26 6l-6.95-1.03a2 2 0 0 1 .61-3.82 2 2 0 0 0-3.38-.05l-8.56 8.02L3.31 1z"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold text-secondary">WhatsApp</h3>
+          <p class="text-slate-600 text-sm mt-1">919586130367</p>
+          <a href="https://wa.me/919586130367" class="mt-2 inline-flex items-center text-xs font-medium text-secondary underline">Open WhatsApp</a>
+        </div>
+
+        <!-- Business Hours Card -->
+        <div class="group border rounded-2xl p-5 bg-white shadow-lg shadow-slate-900/5 hover:shadow-xl transition-shadow">
+          <div class="w-10 h-10 flex items-center justify-center rounded-lg bg-accent/10 text-accent mb-3 group-hover:text-accent transition-colors">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold text-accent">Business Hours</h3>
+          <p class="text-slate-600 text-sm mt-1">Mon - Sat: By Appointment</p>
+          <p class="text-slate-500 text-xs mt-1">Call for Hours</p>
+        </div>
+
+        <!-- Address Card -->
+        <div class="group border rounded-2xl p-5 bg-white shadow-lg shadow-slate-900/5 hover:shadow-xl transition-shadow">
+          <div class="w-10 h-10 flex items-center justify-center rounded-lg bg-surface text-slate-500 mb-3">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold">Address</h3>
+          <p class="text-slate-600 text-sm line-clamp-2">Shop no 1 & 2, Amardeep Landmark<br>Ajwa Rd, opposite pandit din dayal town hall</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION: Embedded Google Maps ============ -->
+    <section class="max-w-7xl mx-auto px-6 py-12">
+      <div class="rounded-2xl overflow-hidden shadow-lg shadow-slate-900/5 bg-white">
+        <!-- Embedded Google Maps iframe -->
+        <iframe
+          width="100%"
+          height="450"
+          style="border:0"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Radhe%20Krishna%20car%20detailing%20Shop%20no%201%20%26%202%2C%20Amardeep%20Landmark%2C%20Ajwa%20Rd%2C%20opposite%20pandit%20din%20dayal%20town%20hall%2C%20Nehru%20Chacha%20Nagar%2C%20Sayaji%20Park%20Society%2C%20Vadodara%2C%20Gujarat%20390019&output=embed">
+        </iframe>
+        <!-- Direct 'Open in Google Maps' link -->
+        <div class="p-5 text-center">
+          <a href="https://www.google.com/maps/place/Radhe+Krishna+car+detailing/data!3m6!1s0x395fcf1ece649765:0x2a976db17bf56d70!8m2!3d22.326835!4d73.2481867!16s%2Fg%2F11m_7bc_9g" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-6 py-3 bg-primary text-white rounded-full text-lg font-medium hover:bg-primary/90 transition-all">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            Open in Google Maps
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION: Booking / Inquiry Form ============ -->
+    <section class="max-w-4xl mx-auto px-6 py-12">
+      <div class="rounded-2xl overflow-hidden shadow-lg shadow-slate-900/5 bg-white">
+        <div class="px-6 py-5 border-b border-slate-200/60">
+          <h2 class="text-2xl font-bold text-primary">Book Your Service</h2>
+          <p class="text-slate-600 mt-1">Get in touch to schedule your car's transformation.</p>
+        </div>
+        <form id="bookingForm" class="p-6 space-y-5">
+          <!-- Full Name -->
+          <div>
+            <label for="fullName" class="block text-sm font-medium text-slate-700 mb-1.5">Full Name</label>
+            <input type="text" id="fullName" name="fullName" required
+              class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-primary focus:outline-none transition-colors"
+              placeholder="Enter your full name">
+          </div>
+
+          <!-- Phone Number -->
+          <div>
+            <label for="phone" class="block text-sm font-medium text-slate-700 mb-1.5">Phone Number</label>
+            <input type="tel" id="phone" name="phone"
+              class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-primary focus:outline-none transition-colors"
+              placeholder="Enter your phone number">
+          </div>
+
+          <!-- Service Dropdown -->
+          <div>
+            <label for="service" class="block text-sm font-medium text-slate-700 mb-1.5">Select Service</label>
+            <select id="service" name="service"
+              class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-primary focus:outline-none transition-colors">
+              <option value="" disabled selected>Choose a service</option>
+              <option value="Exterior Detailing">Exterior Detailing - Complete deep clean and restoration of vehicle paint</option>
+              <option value="Interior Deep Clean">Interior Deep Clean - Thorough vacuuming and shampooing of all cabin surfaces</option>
+              <option value="Ceramic Coating">Ceramic Coating - Professional nano-ceramic polymer application for long-term protection</option>
+              <option value="Paint Correction">Paint Correction - Multi-stage polishing to remove swirls, scratches, and oxidation</option>
+              <option value="Headlight Restoration">Headlight Restoration - Polishing and sealing of oxidized or yellowed headlight lenses</option>
+              <option value="Glass Coating">Glass Coating - Application of hydrophobic sealant to windshields and windows</option>
+            </select>
+          </div>
+
+          <!-- Preferred Date/Time -->
+          <div>
+            <label for="datetime" class="block text-sm font-medium text-slate-700 mb-1.5">Preferred Date & Time</label>
+            <input type="datetime-local" id="datetime" name="datetime"
+              class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-primary focus:outline-none transition-colors">
+          </div>
+
+          <!-- Message -->
+          <div>
+            <label for="message" class="block text-sm font-medium text-slate-700 mb-1.5">Message (Optional)</label>
+            <textarea id="message" name="message" rows="3"
+              class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-primary focus:outline-none resize-none transition-colors"
+              placeholder="Anything else we should know?"></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit"
+            class="w-full rounded-2xl bg-secondary text-white py-3.5 text-lg font-medium hover:bg-amber-600 transition-all">
+            Submit Booking
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================= IDENTICAL FOOTER ============================= -->
+  <footer class="bg-primary text-white">
+    <div class="max-w-7xl mx-auto px-6 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-8 mb-10">
+        <!-- Brand Summary -->
+        <div class="col-span-1">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5 mb-4">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+          <p class="text-slate-200 text-sm">Premium car detailing services in Vadodara, restoring your vehicle's showroom shine with meticulous care and protection.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-semibold mb-3">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="text-slate-300 hover:text-primary transition-colors">Home</a></li>
+            <li><a href="about.html" class="text-slate-300 hover:text-primary transition-colors">About</a></li>
+            <li><a href="services.html" class="text-slate-300 hover:text-primary transition-colors">Services</a></li>
+            <li><a href="reviews.html" class="text-slate-300 hover:text-primary transition-colors">Reviews</a></li>
+            <li><a href="contact.html" class="text-slate-300 hover:text-primary transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Address & Phone -->
+        <div>
+          <h4 class="font-semibold mb-3">Contact</h4>
+          <p class="text-slate-300 text-sm mb-2">Shop no 1 & 2, Amardeep Landmark</p>
+          <p class="text-slate-300 text-sm">Ajwa Rd, opposite pandit din dayal town hall</p>
+          <p class="text-slate-300 text-sm">Nehru Chacha Nagar, Sayaji Park Society</p>
+          <p class="text-slate-300 text-sm">Vadodara, Gujarat 390019</p>
+          <p class="text-slate-300 text-sm">Phone: 095861 30367</p>
+        </div>
+
+        <!-- Hours -->
+        <div>
+          <h4 class="font-semibold mb-3">Hours</h4>
+          <p class="text-slate-300 text-sm">Mon - Sat: By Appointment</p>
+          <p class="text-slate-300 text-sm">Call for Hours</p>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="pt-8 border-t border-slate-900/10 text-slate-400 text-center text-sm">
+        <p>2024 Radhe Krishna car detailing. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================= BOTTOM SCRIPTS ============================= -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const mobileMenuOverlay = document.getElementById('mobileMenuOverlay');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isOpen = mobileDrawer.style.transform === 'translateX(0)' || mobileDrawer.style.transform === '';
+      
+      if (isOpen) {
+        mobileDrawer.style.transform = 'translateX(100%)';
+        mobileMenuOverlay.style.opacity = '0';
+        mobileMenuOverlay.style.visibility = 'hidden';
+      } else {
+        mobileDrawer.style.transform = 'translateX(0)';
+        mobileMenuOverlay.style.opacity = '1';
+        mobileMenuOverlay.style.visibility = 'visible';
+      }
+    });
+
+    mobileMenuOverlay.addEventListener('click', () => {
+      mobileDrawer.style.transform = 'translateX(100%)';
+      mobileMenuOverlay.style.opacity = '0';
+      mobileMenuOverlay.style.visibility = 'hidden';
+    });
+  </script>
+
+  <script>
+    // Simple IntersectionObserver for scroll reveal
+    const revealElements = document.querySelectorAll('.reveal');
+    
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    });
+
+    revealElements.forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      revealObserver.observe(el);
+    });
+  </script>
+
+  <script>
+    // Floating WhatsApp Button
+    const waDigits = '919586130367';
+    const waUrl = `https://wa.me/${waDigits}`;
+    
+    const waButton = document.createElement('a');
+    waButton.href = waUrl;
+    waButton.innerHTML = `
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M2.01 5.99a2 2 0 0 1 1.41 2.47l8.59 8.06L26 6l-6.95-1.03a2 2 0 0 1 .61-3.82 2 2 0 0 0-3.38-.05l-8.56 8.02L3.31 1z"/>
+      </svg>
+    `;
+    waButton.className = 'fixed bottom-6 right-6 p-3 bg-green-600 text-white rounded-full shadow-lg shadow-slate-900/5 hover:bg-green-700 transition-all z-50';
+    waButton.ariaLabel = 'WhatsApp Radhe Krishna car detailing';
+    waButton.title = 'WhatsApp Radhe Krishna car detailing';
+    document.body.appendChild(waButton);
+  </script>
+
+  <script>
+    // Booking Form Vanilla JS Validation
+    const form = document.getElementById('bookingForm');
+    
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const fullName = document.getElementById('fullName').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const datetime = document.getElementById('datetime').value;
+      const message = document.getElementById('message').value.trim();
+      
+      // Basic validation
+      if (!fullName || !phone || !service || !datetime) {
+        alert('Please fill in all required fields.');
+        return;
+      }
+      
+      // Format phone for WhatsApp (remove spaces, ensure digits)
+      const phoneNorm = phone.replace(/\s+/g, '');
+      
+      // Build WhatsApp text message
+      const serviceName = service.replace(/-/g, ' ');
+      const waText = `Hi Radhe Krishna car detailing, I'd like to book: ${serviceName}. Preferred date/time: ${datetime}. Name: ${fullName}.`;
+      
+      // Show confirmation and open WhatsApp if phone exists
+      if (phoneNorm) {
+        // Open WhatsApp deep link
+        window.open(`https://wa.me/${phoneNorm}?text=${encodeURIComponent(waText)}`, '_blank');
+        
+        // Show inline confirmation
+        const confirmation = document.createElement('div');
+        confirmation.className = 'fixed top-20 left-1/2 -translate-x-1/2 bg-white rounded-2xl p-6 shadow-lg shadow-slate-900/5 max-w-md text-center';
+        confirmation.innerHTML = `
+          <div class="w-12 h-12 rounded-full bg-secondary/10 mx-auto mb-4 flex items-center justify-center">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M2 12l20-8-20-8z"/>
+              <path d="M8 16l8-8 8 8z"/>
+              <path d="M12 4l-8 9 8 8 8-9z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-primary mb-2">Booking Submitted!</h3>
+          <p class="text-slate-600 mb-4">We'll contact you on WhatsApp at 919586130367 to confirm your ${serviceName} appointment.</p>
+          <p class="text-slate-500 text-xs">A confirmation summary has been sent to your WhatsApp.</p>
+        `;
+        document.body.appendChild(confirmation);
+        
+        // Remove confirmation after 5 seconds
+        setTimeout(() => {
+          confirmation.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
+          confirmation.style.opacity = '0';
+          confirmation.style.transform = 'translateY(-20px)';
+          setTimeout(() => confirmation.remove(), 300);
+        }, 5000);
+      } else {
+        // No phone - show polished inline confirmation summary
+        const confirmation = document.createElement('div');
+        confirmation.className = 'fixed top-20 left-1/2 -translate-x-1/2 bg-white rounded-2xl p-6 shadow-lg shadow-slate-900/5 max-w-md text-center';
+        confirmation.innerHTML = `
+          <div class="w-12 h-12 rounded-full bg-primary/10 mx-auto mb-4 flex items-center justify-center">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M2 12l20-8-20-8z"/>
+              <path d="M8 16l8-8 8 8z"/>
+              <path d="M12 4l-8 9 8 8 8-9z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-primary mb-2">Booking Submitted!</h3>
+          <p class="text-slate-600 mb-4">Thank you for contacting Radhe Krishna car detailing. We'll get back to you soon at the phone number provided.</p>
+          <p class="text-slate-500 text-xs">Booking details: ${serviceName} on ${datetime}. Name: ${fullName}.</p>
+        `;
+        document.body.appendChild(confirmation);
+        
+        setTimeout(() => {
+          confirmation.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
+          confirmation.style.opacity = '0';
+          confirmation.style.transform = 'translateY(-20px)';
+          setTimeout(() => confirmation.remove(), 300);
+        }, 5000);
+      }
+    });
+  </script>
+
+</body>
+</html>

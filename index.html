@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Radhe Krishna car detailing</title>
+  <meta name="description" content="Showroom shine, showroom confidence - Premium car detailing services in Vadodara. Exterior, interior, ceramic coating & paint correction.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1F2937',
+            secondary: '#F59E0B',
+            accent: '#EF4444',
+            surface: '#FAFAFA',
+            ink: '#111827'
+          },
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ========================= STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/60">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Inline SVG Brand Mark -->
+        <svg class="h-8 w-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
+          <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+          <circle cx="9" cy="9" r="2"/>
+          <path d="M21 15l-3-3l-3 3"/>
+        </svg>
+        <h1 class="text-xl font-bold tracking-tight">Radhe Krishna car detailing</h1>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="relative text-slate-600 hover:text-primary transition-colors font-medium">Home</a>
+        <a href="about.html" class="relative text-slate-600 hover:text-primary transition-colors font-medium">About</a>
+        <a href="services.html" class="relative text-slate-600 hover:text-primary transition-colors font-medium">Services</a>
+        <a href="reviews.html" class="relative text-slate-600 hover:text-primary transition-colors font-medium">Reviews</a>
+        <a href="contact.html" class="relative text-slate-600 hover:text-primary transition-colors font-medium">Contact</a>
+      </nav>
+
+      <!-- CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:095861 30367" class="relative inline-flex items-center rounded-md bg-primary px-4 py-2.5 text-sm font-medium text-white hover:opacity-90 transition-opacity">
+          <svg class="h-4 w-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 2 2v3l11 3 11-3v3a2 2 0 0 1-2 1.72 12.84 12.84 0 0 0-.7 2.81 2 2 0 0 0-.7 2.81 12.84 12.84 0 0 0 .7 2.81z"/>
+            <line x1="2" y1="2" x2="22" y2="2"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="relative inline-flex rounded-md border border-primary px-4 py-2.5 text-sm font-medium text-primary hover:bg-primary/10 hover:text-white transition-all">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================= MOBILE DRAWER ========================= -->
+  <div id="mobileDrawer" class="fixed inset-0 z-40 hidden bg-white transform translate-x-full sm:translate-x-0 transition-transform duration-300">
+    <div class="flex flex-col h-full p-6 pt-14">
+      <button id="mobileMenuBtn" class="absolute top-4 right-4 text-slate-500 hover:text-primary transition-colors" aria-label="Close menu">
+        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+      <a href="index.html" class="block py-3 px-2 text-lg font-medium text-primary hover:underline">Home</a>
+      <a href="about.html" class="block py-3 px-2 text-lg font-medium text-slate-700 hover:underline">About</a>
+      <a href="services.html" class="block py-3 px-2 text-lg font-medium text-slate-700 hover:underline">Services</a>
+      <a href="reviews.html" class="block py-3 px-2 text-lg font-medium text-slate-700 hover:underline">Reviews</a>
+      <a href="contact.html" class="block py-3 px-2 text-lg font-medium text-slate-700 hover:underline">Contact</a>
+    </div>
+  </div>
+
+  <!-- Mobile CTA Trigger -->
+  <button id="mobileCTABtn" class="fixed bottom-6 right-6 sm:hidden rounded-full bg-primary p-3 hover:opacity-90 transition-opacity" aria-label="Call now">
+    <svg class="h-6 w-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 2 2v3l11 3 11-3v3a2 2 0 0 1-2 1.72 12.84 12.84 0 0 0-.7 2.81 2 2 0 0 0-.7 2.81 12.84 12.84 0 0 0 .7 2.81z"/>
+      <line x1="2" y1="2" x2="22" y2="2"/>
+    </svg>
+  </button>
+
+  <!-- ========================= HERO SECTION ========================= -->
+  <section class="pt-32 pb-24 md:pt-48 md:pb-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-8 items-center">
+        <div>
+          <p class="inline-flex items-center rounded-md bg-secondary/10 px-3.5 py-1.5 text-sm font-medium text-secondary mb-6">
+            <svg class="h-4 w-4 mr-2 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+            <span>5.0 rating · 155 reviews</span>
+          </p>
+          <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-primary leading-tight mb-6">
+            Showroom Shine,<br>Showroom Confidence
+          </h1>
+          <p class="text-lg md:text-xl text-slate-600 mb-8 max-w-xl">
+            We transform your vehicle with meticulous care, premium products, and showroom‑worthy results every time.
+          </p>
+          <div class="space-x-4">
+            <a href="contact.html" class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-sm font-medium text-white hover:bg-primary/90 transition-colors">
+              <svg class="h-4 w-4 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 15 2 11"/>
+              </svg>
+              Get A Quote
+            </a>
+            <a href="tel:095861 30367" class="inline-flex items-center rounded-md border border-primary px-6 py-3 text-sm font-medium text-primary hover:bg-primary/10 transition-all">
+              <svg class="h-4 w-4 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="21 15 16 10 6 21"/>
+              </svg>
+              Call Now
+            </a>
+          </div>
+        </div>
+        <!-- Trust Visual -->
+        <div class="relative">
+          <div class="absolute -inset-4 bg-secondary/10 rounded-3xl opacity-70 blur-sm"></div>
+          <div class="relative h-64 md:h-80 rounded-2xl overflow-hidden bg-gradient-to-br from-primary/5 to-surface">
+            <svg class="h-full w-full object-cover" viewBox="0 0 800 600" fill="none">
+              <path d="M0 0L400 300L800 0L800 600L0 600Z" fill="url(#grad)"/>
+              <defs>
+                <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#F59E0B"/>
+                  <stop offset="100%" stop-color="#EF4444"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= TRUST BAR ========================= -->
+  <section class="py-12 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-4 items-center text-sm">
+        <div class="flex items-center gap-2">
+          <svg class="h-5 w-5 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2z"/>
+            <path d="M16 12s-1.98-5.4-5-5.5S4 4.4 4 6.5 5.98 12 8 12c2.02 0 4-.98 4-2h2c0 3.87 3.13 7 7 7z"/>
+          </svg>
+          <span>5.0 ★ Google Rating</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg class="h-5 w-5 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="18" cy="5" r="3"/>
+            <circle cx="6" cy="12" r="3"/>
+            <circle cx="6" cy="18" r="3"/>
+          </svg>
+          <span>155+ Reviews</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg class="h-5 w-5 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2v2h2v2h6v-2h6l-7-7h-5"/>
+          </svg>
+          <span>Vadodara, Gujarat</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg class="h-5 w-5 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8.93-8.38 8-12.36a12.31 12.31 0 0 0-6.64-2.43A11.95 11.95 0 0 0 12 2"/>
+          </svg>
+          <span>Quick Response</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= TOP SERVICES ========================= -->
+  <section class="py-24 md:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-primary mb-4">Our Services</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto">Premium car detailing packages designed to restore and protect your vehicle's beauty</p>
+      </div>
+      <div="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Service Card 1 -->
+        <article class="group border rounded-2xl overflow-hidden hover:shadow-lg transition-shadow">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-primary mb-2">Exterior Detailing</h3>
+            <p class="text-slate-500 text-sm mb-4">Complete deep clean and restoration of vehicle paint</p>
+            <p class="text-slate-400 text-xs">Restores factory finish and protects resale value</p>
+            <a href="services.html" class="inline-flex items-center mt-4 rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-primary/90 transition-colors">
+              View Details
+              <svg class="h-4 w-4 ml-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Service Card 2 -->
+        <article class="group border rounded-2xl overflow-hidden hover:shadow-lg transition-shadow">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-primary mb-2">Interior Deep Clean</h3>
+            <p class="text-slate-500 text-sm mb-4">Thorough vacuuming and shampooing of all cabin surfaces</p>
+            <p class="text-slate-400 text-xs">Eliminates odors and refreshes the driving environment</p>
+            <a href="services.html" class="inline-flex items-center mt-4 rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-primary/90 transition-colors">
+              View Details
+              <svg class="h-4 w-4 ml-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Service Card 3 -->
+        <article class="group border rounded-2xl overflow-hidden hover:shadow-lg transition-shadow">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-primary mb-2">Ceramic Coating</h3>
+            <p class="text-slate-500 text-sm mb-4">Professional nano-ceramic polymer application for long-term protection</p>
+            <p class="text-slate-400 text-xs">Provides hydrophobic protection for up to 2 years</p>
+            <a href="services.html" class="inline-flex items-center mt-4 rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-primary/90 transition-colors">
+              View Details
+              <svg class="h-4 w-4 ml-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Service Card 4 -->
+        <article class="group border rounded-2xl overflow-hidden hover:shadow-lg transition-shadow">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-primary mb-2">Paint Correction</h3>
+            <p class="text-slate-500 text-sm mb-4">Multi-stage polishing to remove swirls, scratches, and oxidation</p>
+            <p class="text-slate-400 text-xs">Achieves a mirror-like, flawless glass finish</p>
+            <a href="services.html" class="inline-flex items-center mt-4 rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-primary/90 transition-colors">
+              View Details
+              <svg class="h-4 w-4 ml-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= WHY CHOOSE US ========================= -->
+  <section class="py-24 md:py-32 bg-secondary/5">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-primary mb-6">Why Choose Radhe Krishna?</h2>
+          <div class="space-y-4">
+            <div class="flex items-start gap-4">
+              <div class="flex-shrink-0 h-8 w-8 rounded-full bg-primary flex items-center justify-center">
+                <svg class="h-5 w-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-semibold text-primary mb-1">Meticulous Craftsmanship</h3>
+                <p class="text-slate-500 text-sm">Every panel, vent, and surface treated with precision and care</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="flex-shrink-0 h-8 w-8 rounded-full bg-primary flex items-center justify-center">
+                <svg class="h-5 w-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8.93-8.38 8-12.36a12.31 12.31 0 0 0-6.64-2.43A11.95 11.95 0 0 0 12 2"/>
+                  <circle cx="10" cy="10" r="3"/>
+                  <circle cx="14" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-semibold text-primary mb-1">Premium Products Only</h3>
+                <p class="text-slate-500 text-sm">Industry-leading ceramic coatings and protectants for lasting results</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="flex-shrink-0 h-8 w-8 rounded-full bg-primary flex items-center justify-center">
+                <svg class="h-5 w-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                  <circle cx="9" cy="9" r="2"/>
+                  <path d="M21 15l-3-3l-3 3"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-semibold text-primary mb-1">Customer Trust</h3>
+                <p class="text-slate-500 text-sm">5.0 rating from 155+ satisfied vehicle owners</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Visual -->
+        <div class="relative">
+          <div class="absolute -inset-4 bg-primary/10 opacity-70 blur-sm rounded-3xl"></div>
+          <div class="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-primary-100 to-secondary-100">
+            <svg class="h-full w-full object-cover" viewBox="0 0 600 600" fill="none">
+              <path d="M300 0L600 300L300 600L0 300Z" fill="url(#grad)"/>
+              <defs>
+                <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#F59E0B"/>
+                  <stop offset="100%" stop-color="#EF4444"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CUSTOMER REVIEWS ========================= -->
+  <section class="py-24 md:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-primary mb-4">What Customers Say</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto">Trusted by Vadodara's car enthusiasts</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Review Card 1 -->
+        <article class="border rounded-2xl p-6 hover:shadow-lg transition-shadow">
+          <div class="flex items-center gap-3 mb-4">
+            <svg class="h-5 w-5 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+            <div>
+              <p class="font-medium text-primary">Rajesh P.</p>
+              <p class="text-xs text-slate-500">via Google</p>
+            </div>
+          </div>
+          <p class="text-slate-600 text-sm leading-relaidtr">"Excellent service! My car's paint looks brand new after the ceramic coating. Highly recommended for detail lovers."</p>
+        </article>
+
+        <!-- Review Card 2 -->
+        <article class="border rounded-2xl p-6 hover:shadow-lg transition-shadow">
+          <div class="flex items-center gap-3 mb-4">
+            <svg class="h-5 w-5 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+            <div>
+              <p class="font-medium text-primary">Priya S.</p>
+              <p class="text-xs text-slate-500">via Google</p>
+            </div>
+          </div>
+          <p class="text-slate-600 text-sm leading-relaxed">"The interior deep clean removed all odors from my 3-year-old car. Very professional team and attention to detail."</p>
+        </article>
+
+        <!-- Review Card 3 -->
+        <article class="border rounded-2xl p-6 hover:shadow-lg transition-shadow">
+          <div class="flex items-center gap-3 mb-4">
+            <svg class="h-5 w-5 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+            <div>
+              <p class="font-medium text-primary">Vikram K.</p>
+              <p class="text-xs text-slate-500">via Google</p>
+</div>
+          </div>
+          <p class="text-slate-600 text-sm leading-relaxed">"Paint correction was amazing - removed all swirls and scratches. Mirror finish guaranteed!"</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CTA BANNER ========================= -->
+  <section class="py-16 bg-gradient-to-b from-primary/10 to-secondary/10 border-t border-primary/20 border-b border-primary/20">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <h2 class="text-xl md:text-2xl font-bold tracking-tight text-primary">Ready for Showroom Shine?</h2>
+          <p class="text-slate-600 mt-1">Book your detailing session today and experience the Radhe Krishna difference</p>
+        </div>
+        <a href="contact.html" class="inline-flex items-center rounded-md bg-primary px-8 py-3 text-sm font-medium text-white hover:bg-primary/90 transition-colors">
+          Book Now
+          <svg class="h-4 w-4 ml-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= SHARED FOOTER ========================= -->
+  <footer class="bg-primary text-white">
+    <div class="max-w-7xl mx-auto px-6 py-12">
+      <div class="grid md:grid-cols-2 gap-8 mb-8">
+        <div class="flex flex-col gap-4">
+          <h3 class="text-lg font-bold tracking-tight">Radhe Krishna car detailing</h3>
+          <p class="text-slate-300 text-sm">Showroom shine, showroom confidence. Premium car detailing services in Vadodara since 2024.</p>
+        </div>
+        <nav class="space-y-2">
+          <a href="index.html" class="text-slate-300 hover:text-white transition-colors text-sm">Home</a>
+          <a href="about.html" class="text-slate-300 hover:text-white transition-colors text-sm">About</a>
+          <a href="services.html" class="text-slate-300 hover:text-white transition-colors text-sm">Services</a>
+          <a href="reviews.html" class="text-slate-300 hover:text-white transition-colors text-sm">Reviews</a>
+          <a href="contact.html" class="text-slate-300 hover:text-white transition-colors text-sm">Contact</a>
+        </nav>
+      </div>
+      <div class="grid grid-cols-2 gap-4 mb-6">
+        <div>
+          <h4 class="font-semibold text-slate-200 text-sm">Location</h4>
+          <p class="text-slate-400 text-xs">Shop no 1 & 2, Amardeep Landmark, Ajwa Rd, opposite pandit din dayal town hall, Nehru Chacha Nagar, Sayaji Park Society, Vadodara, Gujarat 390019</p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-slate-200 text-sm">Contact</h4>
+          <p class="text-slate-400 text-xs">Phone: 095861 30367</p>
+          <p class="text-slate-400 text-xs">WhatsApp: 919586130367</p>
+        </div>
+      </div>
+      <div class="pt-8 border-t border-slate-900/10">
+        <p class="text-slate-400 text-xs">2024 Radhe Krishna car detailing. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= FLOATING WHATSAPP & SCRIPTS ========================= -->
+  <button id="floatingWhatsApp" class="fixed bottom-6 right-6 sm:hidden rounded-full bg-green-500 p-3 hover:opacity-90 transition-opacity z-50" aria-label="WhatsApp us" target="_blank" rel="noopener noreferrer">
+    <svg class="h-6 w-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M2.01 5.99a2 2 0 0 1 0-2.99m12.73 0a2 2 0 0 1 0 2.99m0 0H28a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-1.72m0 0L12 16l-7-3.98m0 0L2.09 5.91m13.91 0a2 2 0 0 1 2 1.72m0 0H28a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6.72m0 0L12 20l7.91-3.91m0 0L2.09 5.91a2 2 0 0 1-2.99 0"/>
+      <circle cx="12" cy="12" r="10"/>
+    </svg>
+  </button>
+  <a href="https://wa.me/919586130367" class="fixed bottom-6 right-6 sm:block hidden rounded-full bg-green-500 p-3 hover:opacity-90 transition-opacity z-50" target="_blank" rel="noopener noreferrer">
+    <svg class="h-6 w-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M2.01 5.99a2 2 0 0 1 0-2.99m12.73 0a2 2 0 0 1 0 2.99m0 0H28a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-1.72m0 0L12 16l-7-3.98m0 0L2.09 5.91m13.91 0a2 2 0 0 1 2 1.72m0 0H28a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6.72m0 0L12 20l7.91-3.91m0 0L2.09 5.91a2 2 0 0 1-2.99 0"/>
+      <circle cx="12" cy="12" r="10"/>
+    </svg>
+  </a>
+
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    
+    mobileMenuBtn.addEventListener('click', () => {
+      const isOpen = mobileDrawer.classList.contains('translate-x-full');
+      mobileDrawer.classList[isOpen ? 'remove' : 'add']('translate-x-full');
+    });
+
+    // Mobile CTA
+    const mobileCTABtn = document.getElementById('mobileCTABtn');
+    if (mobileCTABtn) {
+      mobileCTABtn.addEventListener('click', () => {
+        window.location.href = 'tel:095861 30367';
+      });
+    }
+
+    // Floating WhatsApp
+    const floatingWhatsApp = document.getElementById('floatingWhatsApp');
+    if (floatingWhatsApp) {
+      floatingWhatsApp.addEventListener('click', () => {
+        window.location.href = 'https://wa.me/919586130367';
+      });
+    }
+
+    // IntersectionObserver for scroll reveal
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    };
+
+    const observer = new observer => {
+      observer.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    };
+
+    document.querySelectorAll('.reveal').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      observer.observe(el);
+    });
+
+    // Ensure elements visible if already in viewport on load
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.reveal').forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top >= 0 && rect.bottom <= window.innerHeight) {
+          el.style.opacity = '1';
+          el.style.transform = 'translateY(0)';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

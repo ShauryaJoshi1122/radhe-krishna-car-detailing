@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Radhe Krishna car detailing</title>
+  <meta name="description" content="Professional car detailing services in Vadodara. Exterior detailing, ceramic coating, paint correction, interior deep cleaning, and more. Showroom shine, showroom confidence.">
+  
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Services | Radhe Krishna car detailing">
+  <meta property="og:description" content="Professional car detailing services in Vadodara. Exterior detailing, ceramic coating, paint correction, interior deep cleaning, and more.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://radhe-krishna-car-detailing.com/services.html">
+  
+  <!-- Tailwind CDN with design tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1F2937',
+            secondary: '#F59E0B',
+            accent: '#EF4444',
+            surface: '#FAFAFA',
+            ink: '#111827'
+          },
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Radhe Krishna car detailing", "address": {"@type": "PostalAddress", "streetAddress": "Shop no 1 & 2, Amardeep Landmark, Ajwa Rd, opposite pandit din dayal town hall, Nehru Chacha Nagar, Sayaji Park Society, Vadodara, Gujarat 390019"}, "telephone": "095861 30367", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "155"}}
+  </script>
+  
+  <style>
+    /* Focus states for accessibility */
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid #F59E0B;
+      outline-offset: 2px;
+    }
+    
+    /* Custom checkbox/accordion styles */
+    .accordion-btn {
+      transition: color 0.2s ease, background-color 0.2s ease;
+    }
+    
+    .accordion-btn[aria-expanded="true"] {
+      color: #F59E0B;
+    }
+  </style>
+</head>
+<body class="overflow-x-hidden bg-surface text-ink font-sans">
+
+  <!-- ========================== STICKY HEADER ========================== -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/60">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Inline SVG Brand Icon -->
+        <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <span class="text-xl font-heading font-bold text-primary">Radhe Krishna car detailing</span>
+      </div>
+      
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">Home</a>
+        <a href="about.html" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">About</a>
+        <a href="services.html" class="text-primary font-medium">Services</a>
+        <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">Reviews</a>
+        <a href="contact.html" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">Contact</a>
+      </nav>
+      
+      <!-- CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="contact.html" class="inline-flex items-center gap-2 px-4 py-2 border border-secondary text-secondary font-medium rounded-full hover:bg-secondary/10 transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center gap-2 px-4 py-2 bg-secondary text-white font-medium rounded-full hover:bg-secondary/90 transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 2.49l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2-2.49l7-4a2 2 0 0 0 0-3.46z"/>
+            <circle cx="12" cy="13" r="4"/>
+          </svg>
+          Book Visit
+        </a>
+      </div>
+    </div>
+    
+    <!-- Mobile Hamburger -->
+    <button id="mobileMenuBtn" class="md:hidden w-10 h-10 p-2 flex flex-col justify-center gap-1.5 text-primary hover:text-accent transition-colors" aria-controls="mobileMenu" aria-expanded="false">
+      <span class="w-full h-1.5 bg-primary rounded-full transition-transform duration-300" id="hamburgerLine1"></span>
+      <span class="w-full h-1.5 bg-primary rounded-full transition-transform duration-300" id="hamburgerLine2"></span>
+      <span class="w-full h-1.5 bg-primary rounded-full transition-transform duration-300" id="hamburgerLine3"></span>
+    </button>
+  </header>
+
+  <!-- ========================== MOBILE DRAWER ========================== -->
+  <div id="mobileMenu" class="fixed inset-0 z-40 hidden bg-white/95 backdrop-blur-md transform translate-x-full transition-transform duration-300 ease-out">
+    <div class="flex flex-col h-full p-6 pt-16">
+      <button id="mobileCloseBtn" class="absolute top-4 right-4 w-10 h-10 flex items-center justify-center text-accent hover:text-primary transition-colors" aria-label="Close menu">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <a href="index.html" class="block py-3 px-2 text-lg font-medium hover:text-secondary transition-colors">Home</a>
+      <a href="about.html" class="block py-3 px-2 text-lg font-medium hover:text-secondary transition-colors">About</a>
+      <a href="services.html" class="block py-3 px-2 text-lg font-medium text-secondary hover:text-secondary transition-colors">Services</a>
+      <a href="reviews.html" class="block py-3 px-2 text-lg font-medium hover:text-secondary transition-colors">Reviews</a>
+      <a href="contact.html" class="block py-3 px-2 text-lg font-medium hover:text-secondary transition-colors">Contact</a>
+      <div class="mt-auto pt-6 border-t border-slate-200/60">
+        <a href="tel:095861 30367" class="block py-3 px-4 text-secondary hover:text-primary transition-colors">Call Now: 095861 30367</a>
+        <a href="contact.html" class="block py-3 px-4 text-secondary hover:text-primary transition-colors">Book Visit</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================== HERO SECTION ========================== -->
+  <section class="pt-32 md:pt-48 pb-24 bg-gradient-to-b from-primary via-surface to-primary/10 min-h-screen">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h1 class="mb-4 text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-primary leading-tight">
+        Specialized Auto Detailing Services
+      </h1>
+      <p class="mb-8 text-lg md:text-xl text-slate-600 max-w-2xl mx-auto">
+        Professional care for every inch of your vehicle. From showroom restoration to long-term protection.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-3 justify-center">
+        <a href="contact.html" class="inline-flex items-center gap-2 px-6 py-3 bg-secondary text-white font-medium rounded-full hover:bg-secondary/90 transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          </svg>
+          Book Your Service
+        </a>
+        <a href="tel:095861 30367" class="inline-flex items-center gap-2 px-6 py-3 border border-secondary text-secondary font-medium rounded-full hover:bg-secondary/10 transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 2.49l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2-2.49l7-4a2 2 0 0 0 0-3.46z"/>
+            <circle cx="12" cy="13" r="4"/>
+          </svg>
+          Call: 095861 30367
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== SERVICE CARDS ========================== -->
+  <main class="max-w-7xl mx-auto px-6 py-24">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+      <!-- Each service card -->
+      <!-- Exterior Detailing -->
+      <article class="group border rounded-2xl overflow-hidden hover:shadow-lg transition-shadow duration-300" tabindex="0">
+        <div class="p-5">
+          <h3 class="text-xl font-heading font-semibold text-primary mb-3">Exterior Detailing</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Complete deep clean and restoration of vehicle paint. Our comprehensive exterior service removes contaminants, road grime, and oxidation to restore your vehicle's factory finish.
+          </p>
+          <a href="contact.html" class="mt-4 inline-flex items-center gap-2 px-4 py-2 bg-secondary text-white font-medium rounded-full hover:bg-secondary/90 transition-all">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+            Book This Service
+          </a>
+        </div>
+      </article>
+      
+      <!-- Interior Deep Clean -->
+      <article class="group border rounded-2xl overflow-hidden hover:shadow-lg transition-shadow duration-300" tabindex="0">
+        <div class="p-5">
+          <h3 class="text-xl font-heading font-semibold text-primary mb-3">Interior Deep Clean</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Thorough vacuuming and shampooing of all cabin surfaces. We eliminate odors, remove stains, and refresh the driving environment for a pristine interior experience.
+          </p>
+          <a href="contact.html" class="mt-4 inline-flex items-center gap-2 px-4 py-2 bg-secondary text-white font-medium rounded-full hover:bg-secondary/90 transition-all">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+            Book This Service
+          </a>
+        </div>
+      </article>
+      
+      <!-- Ceramic Coating -->
+      <article class="group border rounded-2xl overflow-hidden hover:shadow-lg transition-shadow duration-300" tabindex="0">
+        <div class="p-5">
+          <h3 class="text-xl font-heading font-semibold text-primary mb-3">Ceramic Coating</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Professional nano-ceramic polymer application for long-term protection. Provides hydrophobic protection for up to 2 years, making maintenance easier and preserving your investment.
+          </p>
+          <a href="contact.html" class="mt-4 inline-flex items-center gap-2 px-4 py-2 bg-secondary text-white font-medium rounded-full hover:bg-secondary/90 transition-all">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+            Book This Service
+          </a>
+        </div>
+      </article>
+      
+      <!-- Paint Correction -->
+      <article class="group border rounded-2xl overflow-hidden hover:shadow-lg transition-shadow duration-300" tabindex="0">
+        <div class="p-5">
+          <h3 class="text-xl font-heading font-semibold text-primary mb-3">Paint Correction</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Multi-stage polishing to remove swirls, scratches, and oxidation. Achieves a mirror-like, flawless glass finish that makes your vehicle shine from every angle.
+          </p>
+          <a href="contact.html" class="mt-4 inline-flex items-center gap-2 px-4 py-2 bg-secondary text-white font-medium rounded-full hover:bg-secondary/90 transition-all">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+            Book This Service
+          </a>
+        </div>
+      </article>
+      
+      <!-- Headlight Restoration -->
+      <article class="group border rounded-2xl overflow-hidden hover:shadow-lg transition-shadow duration-300" tabindex="0">
+        <div class="p-5">
+          <h3 class="text-xl font-heading font-semibold text-primary mb-3">Headlight Restoration</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Polishing and sealing of oxidized or yellowed headlight lenses. Improves nighttime visibility and vehicle aesthetics, ensuring you see and are seen on the road.
+          </p>
+          <a href="contact.html" class="mt-4 inline-flex items-center gap-2 px-4 py-2 bg-secondary text-white font-medium rounded-full hover:bg-secondary/90 transition-all">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+            Book This Service
+          </a>
+        </div>
+      </article>
+      
+      <!-- Glass Coating -->
+      <article class="group border rounded-2xl overflow-hidden hover:shadow-lg transition-shadow duration-300" tabindex="0">
+        <div class="p-5">
+          <h3 class="text-xl font-heading font-semibold text-primary mb-3">Glass Coating</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Application of hydrophobic sealant to windshields and windows. Ensures rain beads off instantly for clearer vision and improved safety in all weather conditions.
+          </p>
+          <a href="contact.html" class="mt-4 inline-flex items-center gap-2 px-4 py-2 bg-secondary text-white font-medium rounded-full hover:bg-secondary/90 transition-all">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+            Book This Service
+          </a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- ========================== HOW IT WORKS ========================== -->
+  <section class="max-w-7xl mx-auto px-6 py-24 bg-primary/5">
+    <div class="grid max-w-2xl mx-auto space-y-6">
+      <div class="flex items-start gap-3">
+        <div class="w-10 h-10 rounded-2xl bg-secondary flex items-center justify-center flex-shrink-0">
+          <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </div>
+        <div>
+          <h4 class="font-heading font-medium text-primary">1. Reach Out / Book</h4>
+          <p class="text-slate-600 text-sm">Contact us via phone, WhatsApp, or the booking form to schedule your appointment.</p>
+        </div>
+      </div>
+      <div class="flex items-start gap-3">
+        <div class="w-10 h-10 rounded-2xl bg-secondary flex items-center justify-center flex-shrink-0">
+          <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+        </div>
+        <div>
+          <h4 class="font-heading font-medium text-primary">2. Consultation / Visit</h4>
+          <p class="text-slate-600 text-sm">Our experts inspect your vehicle, discuss your needs, and recommend the best services for your car.</p>
+        </div>
+      </div>
+      <div class="flex items-start gap-3">
+        <div class="w-10 h-10 rounded-2xl bg-secondary flex items-center justify-center flex-shrink-0">
+          <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <polyline points="22 4 12 14.01 9 11.01"/>
+          </svg>
+        </div>
+        <div>
+          <h4 class="font-heading font-medium text-primary">3. Quality Delivery &amp; Follow-up</h4>
+          <p class="text-slate-600 text-sm">We deliver showroom-quality results with meticulous attention to detail, followed by care instructions and follow-up.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== INTERACTIVE FAQ ========================== -->
+  <section class="max-w-7xl mx-auto px-6 py-24">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-3xl font-heading font-bold text-primary mb-8 text-center">Frequently Asked Questions</h2>
+      <div class="accordion space-y-2">
+        <!-- Q1 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-3 text-left font-medium text-primary rounded-2xl bg-surface hover:bg-slate-50 transition-colors" aria-controls="q1" aria-expanded="false">
+            <span>What services include paint correction and how does it work?</span>
+            <svg class="w-5 h-5 transition-transform duration-300" id="icon1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+            <svg class="w-5 h-5 transition-transform duration-300 hidden" id="icon1-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6M18 15l6-6-6-6"/>
+            </svg>
+          </button>
+          <div id="q1" class="accordion-content py-3 px-3 text-slate-600 text-sm hidden">
+            Paint correction involves multi-stage polishing to remove swirl marks, light scratches, and oxidation. We use progressively finer compounds to restore your paint's clarity and depth, achieving a mirror-like finish.
+          </div>
+        </div>
+        
+        <!-- Q2 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-3 text-left font-medium text-primary rounded-2xl bg-surface hover:bg-slate-50 transition-colors" aria-controls="q2" aria-expanded="false">
+            <span>How long does ceramic coating last and is it worth it?</span>
+            <svg class="w-5 h-5 transition-transform duration-300" id="icon2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+            <svg class="w-5 h-5 transition-transform duration-300 hidden" id="icon2-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6M18 15l6-6-6-6"/>
+            </svg>
+          </button>
+          <div id="q2" class="accordion-content py-3 px-3 text-slate-600 text-sm hidden">
+            Professional ceramic coating provides hydrophobic protection for up to 2 years, depending on maintenance. It's worth it for long-term paint preservation, easier cleaning, and maintaining resale value.
+          </div>
+        </div>
+        
+        <!-- Q3 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-3 text-left font-medium text-primary rounded-2xl bg-surface hover:bg-slate-50 transition-colors" aria-controls="q3" aria-expanded="false">
+            <span>Do you offer mobile or pickup/drop-off service?</span>
+            <svg class="w-5 h-5 transition-transform duration-300" id="icon3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+            <svg class="w-5 h-5 transition-transform duration-300 hidden" id="icon3-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6M18 15l6-6-6-6"/>
+            </svg>
+          </button>
+          <div id="q3" class="accordion-content py-3 px-3 text-slate-600 text-sm hidden">
+            Currently we serve customers at our shop in Vadodara. Please contact us to discuss your specific needs and we'll do our best to accommodate.
+          </div>
+        </div>
+        
+        <!-- Q4 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-3 text-left font-medium text-primary rounded-2xl bg-surface hover:bg-slate-50 transition-colors" aria-controls="q4" aria-expanded="false">
+            <span>What's the difference between interior deep clean and glass coating?</span>
+            <svg class="w-5 h-5 transition-transform duration-300" id="icon4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+            <svg class="w-5 h-5 transition-transform duration-300 hidden" id="icon4-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6M18 15l6-6-6-6"/>
+            </svg>
+          </button>
+          <div id="q4" class="accordion-content py-3 px-3 text-slate-600 text-sm hidden">
+            Interior deep clean focuses on cabin surfaces—vacuuming, shampooing, and odor removal. Glass coating applies hydrophobic sealant to windows and windshields for rain repellency and clearer visibility.
+          </div>
+        </div>
+        
+        <!-- Q5 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-3 text-left font-medium text-primary rounded-2xl bg-surface hover:bg-slate-50 transition-colors" aria-controls="q5" aria-expanded="false">
+            <span>Can you remove swirl marks from dark-colored vehicles?</span>
+            <svg class="w-5 h-5 transition-transform duration-300" id="icon5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+            <svg class="w-5 h-5 transition-transform duration-300 hidden" id="icon5-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6M18 15l6-6-6-6"/>
+            </svg>
+          </button>
+          <div id="q5" class="accordion-content py-3 px-3 text-slate-600 text-sm hidden">
+            Yes, our paint correction service specifically targets swirl marks and imperfections on all paint colors, including dark shades. We use specialized lighting and techniques to safely remove defects.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== FLOATING WHATSAPP ========================== -->
+  <a href="https://wa.me/919586130367" class="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-green-500 text-white p-3 rounded-full hover:bg-green-600 transition-colors shadow-lg shadow-slate-900/5" target="_blank" aria-label="WhatsApp us">
+    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+      <polyline points="22 4 12 14.01 9 11.01"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- ========================== FOOTER ========================== -->
+  <footer class="bg-primary/5 border-t border-slate-200/60">
+    <div class="max-w-7xl mx-auto px-6 py-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8">
+        <!-- Brand -->
+        <div class="col-span-1">
+          <div class="flex items-center gap-2 mb-4">
+            <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+            <span class="text-xl font-heading font-bold text-primary">Radhe Krishna car detailing</span>
+          </div>
+          <p class="text-slate-600 text-sm mt-2">
+            Showroom shine, showroom confidence. Professional car detailing services in Vadodara since 2024.
+          </p>
+        </div>
+        
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-heading font-medium text-primary mb-4">Quick Links</h4>
+          <nav>
+            <a href="index.html" class="block text-slate-600 hover:text-primary transition-colors text-sm">Home</a>
+            <a href="about.html" class="block text-slate-600 hover:text-primary transition-colors text-sm">About</a>
+            <a href="services.html" class="block text-slate-600 hover:text-primary transition-colors text-sm">Services</a>
+            <a href="reviews.html" class="block text-slate-600 hover:text-primary transition-colors text-sm">Reviews</a>
+            <a href="contact.html" class="block text-slate-600 hover:text-primary transition-colors text-sm">Contact</a>
+          </nav>
+        </div>
+        
+        <!-- Services -->
+        <div>
+          <h4 class="font-heading font-medium text-primary mb-4">Our Services</h4>
+          <nav>
+            <a href="#" class="block text-slate-600 hover:text-primary transition-colors text-sm">Exterior Detailing</a>
+            <a href="#" class="block text-slate-600 hover:text-primary transition-colors text-sm">Interior Deep Clean</a>
+            <a href="#" class="block text-slate-600 hover:text-primary transition-colors text-sm">Ceramic Coating</a>
+            <a href="#" class="block text-slate-600 hover:text-primary transition-colors text-sm">Paint Correction</a>
+          </nav>
+        </div>
+        
+        <!-- Contact Info -->
+        <div>
+          <h4 class="font-heading font-medium text-primary mb-4">Contact</h4>
+          <nav>
+            <p class="block text-slate-600 text-sm mb-2">
+              <span class="font-medium">Address:</span> Shop no 1 & 2, Amardeep Landmark, Ajwa Rd, opposite pandit din dayal town hall, Nehru Chacha Nagar, Sayaji Park Society, Vadodara, Gujarat 390019
+            </p>
+            <p class="block text-slate-600 text-sm mb-2">
+              <span class="font-medium">Phone:</span> 095861 30367
+            </p>
+            <p class="block text-slate-600 text-sm">
+              <span class="font-medium">Hours:</span> Mon - Sat: By Appointment / Call for Hours
+            </p>
+          </nav>
+        </div>
+        
+        <!-- Social -->
+        <div>
+          <h4 class="font-heading font-medium text-primary mb-4">Follow Us</h4>
+          <nav class="space-y-2">
+            <a href="#" class="flex items-center gap-2 text-slate-600 hover:text-secondary transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2c5.52 0 10 4.48 10 10s-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2zM14.59 8.75c-.78-.66-1.76-.66-2.54 0L5 12l5.41 3.25c.52.45.53 1.22.04 1.69l-3.55 2.36a1 1 0 0 1-1.29 0l-3.55-2.36c-.51-.34-.5-1.11.04-1.69z"/>
+                <circle cx="12" cy="13" r="3"/>
+              </svg>
+              Twitter
+            </a>
+            <a href="#" class="flex items-center gap-2 text-slate-600 hover:text-secondary transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16.73 19.3a5.94 5.94 0 0 1-.37-.61.82.82 0 0 0-.15-.41 4.65 4.65 0 0 0-.28-.71c-.15-.35-.22-.67-.22-1.01 0-.5.2-.9.53-1.23l.07-.12c.88.57 2.08.85 3.39.85 2.5 0 4.5-2 4.5-4.5 0-.35-.02-.68-.08-1.01a13.66 13.66 0 0 0-.67-.91l-.02-.11c-.45-.37-.91-.66-1.42-.86-.59-.22-1.22-.25-1.83-.08a4.89 4.89 0 0 0-.17.41c-.1.25-.18.51-.25.78a7.03 7.03 0 0 1-.24.71l-.01.07c-.22.44-.3 1.01-.28 1.63 0 .31.12.62.27.93a12.32 12.32 0 0 0 .71.28c.37 0 .71-.1 1.01-.28a5.42 5.42 0 0 1 .45-.61.8.8 0 0 0-.15-.38 4.72 4.72 0 0 0-.29-.66 4.67 4.67 0 0 0-.46-.38c-.21-.1-.43-.15-.65-.15-.27 0-.53.05-.78.15zM12 4.17a7.86 7.86 0 0 0-2.57 1.09c-.33.16-.67.3-1.01.43a.51.51 0 0 0-.3.12.53.53 0 0 0-.12.33c-.03.11-.05.23-.05.35a5.61 5.61 0 0 1-.32.51 5.36 5.36 0 0 1-.55.26 5.33 5.33 0 0 1-.52-.3 5.29 5.29 0 0 1-.32-.51c-.08-.16-.1-.33-.1-.51a4.87 4.87 0 0 0-.27-.65 4.99 4.99 0 0 0-.32-.8 4.89 4.89 0 0 0-.31-.57c-.06-.1-.09-.2-.09-.31a4.97 4.97 0 0 0-.27-.71 4.88 4.88 0 0 0-.32-.7 4.92 4.92 0 0 0-.3.57 4.96 4.96 0 0 0-.18.43c-.1.28-.17.57-.22.87a7.06 7.06 0 0 1-.18.5l-.01.06c0 .29.08.58.22.86.2.33.5.5 .81.5.5.1 0 .2-.06.3-.16z"/>
+              </svg>
+              Instagram
+            </a>
+            <a href="#" class="flex items-center gap-2 text-slate-600 hover:text-secondary transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.3 8.207 11.387.599.111.793-.261.793-.575v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237.7 1.146 1.834 1.237 2.292.967.806.446.108.134-.07.29-.087.436-1.16.54-2.37 0-2.37 0-1.535-.008-2.93-.008-2.93-1.257-.816-1.726-1.237.797-1.237.739.067.804 1.02.793 1.02.546 0 1.034-.01 1.494-.01.509 0 1.038.008 1.494.01.546 1.4 1.919 1.4 2.93 0 1.535.008 2.93.008 2.93 1.257.816 1.727 1.238 2.293.967.698.18 1.236.06 1.839-.07.69-.547.85-1.23 1.089-1.976.226-.358.444-.71 1.04-1.05a.58.58 0 0 1.05-.02c.51.29.78.56 1.04.83.09.09.17.18.25.26.06.05.11.11.17.17.09.06.17.11.25.15.09.05.18.11.26.15a7.08 7.08 0 0 0 .26.27 7.24 7.24 0 0 0 .27.26 7.16 7.16 0 0 0 .11.33c.05.11.08.23.11.35 0 .31-.05.53-.15.78a4.96 4.96 0 0 1-.26.66l-.09.07a4.76 4.76 0 0 1-.27.65 4.99 4.99 0 0 1-.32.71 4.91 4.91 0 0 1-.3-.57c-.06-.1-.09-.2-.09-.31a4.95 4.95 0 0 0-.27-.7 4.89 4.89 0 0 0-.3-.71 4.95 4.95 0 0 0-.29-.66c-.21-.1-.43-.15-.65-.15-.26 0-.53.05-.78.15z"/>
+              </svg>
+              Facebook
+            </a>
+          </nav>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Copyright -->
+    <div class="mt-8 pt-8 border-t border-slate-200/60 text-center text-slate-600 text-sm">
+      <p>2024 Radhe Krishna car detailing. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ========================== SCRIPT ========================== -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileCloseBtn = document.getElementById('mobileCloseBtn');
+    const htmlBody = document.documentElement;
+    
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.remove('translate-x-full');
+        htmlBody.style overflow = 'hidden';
+        mobileMenuBtn.setAttribute('aria-expanded', 'true');
+      });
+    }
+    
+    if (mobileCloseBtn && mobileMenu) {
+      mobileCloseBtn.addEventListener('click', () => {
+        mobileMenu.classList.add('translate-x-full');
+        htmlBody.style overflow = '';
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    }
+    
+    // Close mobile menu on link click
+    const mobileLinks = mobileMenu?.querySelectorAll('a');
+    if (mobileLinks) {
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('translate-x-full');
+          htmlBody.style overflow = '';
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+    
+    // Intersection Observer for scroll reveal
+    document.addEventListener('DOMContentLoaded', () => {
+      const revealElements = document.querySelectorAll('.reveal');
+      
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+      
+      revealElements.forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        revealObserver.observe(el);
+      });
+    });
+    
+    // FAQ Accordion functionality
+    document.addEventListener('DOMContentLoaded', () => {
+      const accordionBtns = document.querySelectorAll('.accordion-btn');
+      
+      accordionBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+          const content = btn.nextElementSibling;
+          const icon = btn.querySelector('svg:last-child');
+          const openIcon = btn.querySelector('svg:first-child');
+          
+          // Toggle expanded state
+          btn.setAttribute('aria-expanded', !isExpanded);
+          
+          // Toggle icon visibility
+          if (icon) icon.classList.toggle('hidden', isExpanded);
+          if (openIcon) openIcon.classList.toggle('hidden', !isExpanded);
+          
+          // Toggle content visibility
+          if (content) {
+            if (!isExpanded) {
+              content.classList.remove('hidden');
+              content.style.maxHeight = content.scrollHeight + 'px';
+            } else {
+              content.style.maxHeight = '0';
+              content.addEventListener('transitionend', () => {
+                content.classList.add('hidden');
+              }, { once: true });
+            }
+          }
+        });
+      });
+      
+      // Initially reveal already visible elements
+      const alreadyVisible = document.querySelectorAll('.reveal:not(:empty)');
+      alreadyVisible.forEach(el => {
+        el.style.opacity = '1';
+        el.style.transform = 'translateY(0)';
+      });
+    });
+  </script>
+</body>
+</html>

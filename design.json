@@ -1,0 +1,48 @@
+{
+  "niche": "auto-detailing",
+  "tone": "premium, trustworthy, meticulous",
+  "tagline": "Showroom shine, showroom confidence",
+  "primary_hex": "#1F2937",
+  "secondary_hex": "#F59E0B",
+  "accent_hex": "#EF4444",
+  "surface_hex": "#FAFAFA",
+  "ink_hex": "#111827",
+  "heading_font": "Outfit",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initials": "RK",
+  "services": [
+    {
+      "name": "Exterior Detailing",
+      "short": "Complete deep clean and restoration of vehicle paint",
+      "benefit": "Restores factory finish and protects resale value"
+    },
+    {
+      "name": "Interior Deep Clean",
+      "short": "Thorough vacuuming and shampooing of all cabin surfaces",
+      "benefit": "Eliminates odors and refreshes the driving environment"
+    },
+    {
+      "name": "Ceramic Coating",
+      "short": "Professional nano-ceramic polymer application for long-term protection",
+      "benefit": "Provides hydrophobic protection for up to 2 years"
+    },
+    {
+      "name": "Paint Correction",
+      "short": "Multi-stage polishing to remove swirls, scratches, and oxidation",
+      "benefit": "Achieves a mirror-like, flawless glass finish"
+    },
+    {
+      "name": "Headlight Restoration",
+      "short": "Polishing and sealing of oxidized or yellowed headlight lenses",
+      "benefit": "Improves nighttime visibility and vehicle aesthetics"
+    },
+    {
+      "name": "Glass Coating",
+      "short": "Application of hydrophobic sealant to windshields and windows",
+      "benefit": "Ensures rain beads off instantly for clearer vision"
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}
